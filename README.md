@@ -1,37 +1,35 @@
-# DHL Group vs UPS and FedEx: where did DHL's margin go?
+# DHL compared with UPS and FedEx (2021-2025)
 
-A five-year comparison (2021 to 2025) of revenue, margins, returns and cash for three global logistics companies, built in Excel from published company figures.
+I wanted to see why DHL's profit fell, and how DHL compares with UPS and FedEx. I used Excel and each company's published figures.
 
-## Headline findings
+## What I found
 
-- DHL's operating profit (EBIT) fell from €7,978m to €6,103m while revenue rose about 1%. The fall came from margin, not sales.
-- Express (-€1,058m), Post & Parcel Germany (-€715m) and Global Forwarding, Freight (-€547m) drove it. Supply Chain grew (+€456m).
-- UPS had the highest operating margin every year but lost the most (13.2% to 8.9%). FedEx had the lowest (about 5% to 7%).
-- DHL's net debt rose from €12.8bn to €21.5bn while dividends stayed above €2bn a year.
+- DHL's operating profit (EBIT) fell from €7,978m to €6,103m, but revenue rose about 1%. So the problem was lower margins, not lower sales.
+- Most of the fall was in Express (-€1,058m), Post & Parcel Germany (-€715m) and Global Forwarding, Freight (-€547m). Supply Chain went up (+€456m).
+- UPS had the highest operating margin every year, but it fell the most (13.2% to 8.9%). FedEx had the lowest (about 5% to 7%).
+- DHL's net debt went up from €12.8bn to €21.5bn, and it still paid over €2bn of dividends a year.
 
 ![One-page summary](one-page.png)
 
-## What is in the workbook
+## The workbook
 
 [DHL-margin-analysis.xlsx](DHL-margin-analysis.xlsx) ([one-page PDF](one-page.pdf))
 
-| Sheet | Contents |
+| Sheet | What is on it |
 | --- | --- |
-| One page | Scorecard, two charts and findings |
-| Data | Reported figures typed in from company publications |
-| Calcs | Margins, growth, revenue index and CAGR |
-| Returns | Return on equity with a DuPont breakdown, and return on assets |
+| One page | Summary table, two charts and findings |
+| Data | Figures typed in from company reports |
+| Calcs | Margins and growth |
+| Returns | Return on equity and return on assets |
 | Cash | Free cash flow, cash conversion, capex, DHL debt and dividends |
-| Size in EUR | All three companies converted to euros |
-| DHL divisions | Revenue, EBIT, margins and a sales-versus-margin profit bridge |
-| Scenario 2026 | Bear, base and bull cases with a sensitivity table |
-| Sources | A link for each set of figures |
+| Size in EUR | All three companies in euros |
+| DHL divisions | Revenue, EBIT and margin for each division |
+| Sources | Links to the figures |
 
-## Method and limits
+## Things to be careful about
 
-- Figures are as reported, not adjusted. UPS's 2021 net profit includes a large one-off pension gain.
-- DHL reports under IFRS; UPS and FedEx under US GAAP. Lease accounting differs, which flatters DHL's operating cash flow in this comparison.
-- FedEx's year ends 31 May, so "2025" means the year to May 2026. Its conversion to euros uses calendar-year average rates and is approximate.
-- Simple free cash flow is operating cash flow less capital expenditure. It is not the same as DHL's own published free cash flow.
-- Returns use year-end balances rather than averages.
-- The 2026 scenarios rest on assumed growth and margins. The base case is deliberately set close to DHL's guidance of more than €7.0bn EBIT (5 November 2026), so it is not an independent forecast.
+- The figures are as reported. I have not adjusted them. UPS's 2021 net profit includes a large one-off pension gain.
+- DHL uses IFRS accounting and UPS and FedEx use US GAAP. They treat leases differently, which makes DHL's cash flow look better.
+- FedEx's year ends on 31 May, so its "2025" is the year to May 2026. Its figures in euros are approximate.
+- Free cash flow here is operating cash flow minus capital spending. DHL's own published figure is different.
+- Returns use year-end balances, not averages.
